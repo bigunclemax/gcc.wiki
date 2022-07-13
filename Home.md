@@ -1,4 +1,4 @@
-#Sync3 QNX GCC 11.2 toolchain for Linux
+# Sync3 QNX GCC 11.2 toolchain for Linux  
 This toolchain consists of two parts:
 - GNU GCC 11.2 and Binutils 2.38
 - Sysroot from QNX SPD 6.5
@@ -23,3 +23,5 @@ echo $'#include<iostream>\nint main(){std::cout<<"Hello!"<<std::endl;return 0;}'
 ## Build from source
 If you want to build your own toolchain feel free to use this [instruction](https://github.com/bigunclemax/gcc/wiki/Build-from-sources)
 
+
+## Known problems
