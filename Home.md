@@ -21,5 +21,5 @@ echo $'#include<iostream>\nint main(){std::cout<<"Hello!"<<std::endl;return 0;}'
 ```
 
 ## Build from source
-If you want to build your own toolchain feel free to use this [instruction]()
+If you want to build your own toolchain feel free to use this [instruction](https://github.com/bigunclemax/gcc/wiki/Build-from-sources)
 
