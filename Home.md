@@ -1,6 +1,6 @@
 # Sync3 toolchain
 
-## Build Binary utilities (binutils-2.37)
+## Build Binary utilities (binutils-2.38)
 ### Sources
 Download and unpack  
 `wget https://ftp.gnu.org/gnu/binutils/binutils-2.38.tar.gz`
