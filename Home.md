@@ -6,7 +6,7 @@ This toolchain consists of two parts:
 ## Installation from pre-build package
 1. [Download GCC](https://disk.yandex.ru/d/YO74T3qg2SkF5w) and extract it to any folder
 2. [Download Sysroot](https://disk.yandex.ru/d/lBG0SUsqjkMjKw) and extract it to a following folder:
-    /path_to_unpacked_gcc/arm-fmods-nto-qnx6.5.0eabi/sys-root/
+    `/path_to_unpacked_gcc/arm-fmods-nto-qnx6.5.0eabi/sys-root/`
 3. ????
 4. PROFIT!!!
 
