@@ -37,5 +37,3 @@ https://github.com/bigunclemax/gcc
 make
 make install
 ```
-
-# Known problems
